@@ -54,7 +54,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
 
       # 0. PROVES: the validator below and the runner in renovate.yml are the
       #    same Renovate. A judge on another version than its subject is how
